@@ -50,6 +50,13 @@
     <td>Diana 的 ROS 2 Jazzy（Ubuntu 24.04）软件包（即将推出）。</td>
   </tr>
   <tr>
+    <td width="120" align="center" valign="middle"><b>控制器</b></td>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/diana_follower_controllers"><img src="https://img.shields.io/badge/diana__follower__controllers-Repo-0E8A7D?style=flat-square&logo=github" alt="diana_follower_controllers"></a>
+    </td>
+    <td>Diana 的 ROS 2 Humble 跟随控制器：接收遥操作设备（GELLO、SpaceMouse）或 AI 模型发出的低频控制指令，同时保持 1 kHz 控制回路。</td>
+  </tr>
+  <tr>
     <td rowspan="2" width="120" align="center" valign="middle"><b>开发者 SDK</b></td>
     <td>
       <a href="https://github.com/AgileRobots-APAC/diana_sdk_cpp"><img src="https://img.shields.io/badge/diana__sdk__cpp-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="diana_sdk_cpp"></a>
@@ -88,6 +95,20 @@
       <a href="https://github.com/AgileRobots-APAC/diana_libfranka_overlay"><img src="https://img.shields.io/badge/diana__libfranka__overlay-Repo-0E8A7D?style=flat-square&logo=github" alt="diana_libfranka_overlay"></a>
     </td>
     <td>基于上游 libfranka 的机械臂补丁，支持 Diana3、Diana7 和 Diana7G2，每款机械臂一个分支。</td>
+  </tr>
+  <tr>
+    <td width="120" align="center" valign="middle"><b>数据采集</b></td>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/labs"><img src="https://img.shields.io/badge/labs-Repo-0E8A7D?style=flat-square&logo=github" alt="labs"></a>
+    </td>
+    <td>LABS（Learning &amp; Acquisition of Behaviors Suite），Fork 自 <a href="https://github.com/frankarobotics/labs">frankarobotics/labs</a>：基于微服务的机器人数据采集平台，支持 Diana3 和 Diana7G2，涵盖单臂和双臂遥操作方案。</td>
+  </tr>
+  <tr>
+    <td width="120" align="center" valign="middle"><b>遥操作</b></td>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/gello_software"><img src="https://img.shields.io/badge/gello__software-Repo-0E8A7D?style=flat-square&logo=github" alt="gello_software"></a>
+    </td>
+    <td>GELLO 低成本机械臂遥操作框架，Fork 自 <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>，为 Diana 提供 ROS 2 状态发布器以及单臂和双臂配置。</td>
   </tr>
 </table>
 

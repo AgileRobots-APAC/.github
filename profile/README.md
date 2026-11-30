@@ -52,6 +52,13 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     <td>ROS 2 Jazzy (Ubuntu 24.04) packages for Diana (coming soon).</td>
   </tr>
   <tr>
+    <td width="120" align="center" valign="middle"><b>Controllers</b></td>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/diana_follower_controllers"><img src="https://img.shields.io/badge/diana__follower__controllers-Repo-0E8A7D?style=flat-square&logo=github" alt="diana_follower_controllers"></a>
+    </td>
+    <td>ROS 2 Humble follower controllers for Diana: follow low-frequency commands from teleoperation devices (GELLO, space mouse) or AI models while keeping the 1 kHz control loop.</td>
+  </tr>
+  <tr>
     <td rowspan="2" width="120" align="center" valign="middle"><b>Developer SDKs</b></td>
     <td>
       <a href="https://github.com/AgileRobots-APAC/diana_sdk_cpp"><img src="https://img.shields.io/badge/diana__sdk__cpp-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="diana_sdk_cpp"></a>
@@ -90,6 +97,20 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
       <a href="https://github.com/AgileRobots-APAC/diana_libfranka_overlay"><img src="https://img.shields.io/badge/diana__libfranka__overlay-Repo-0E8A7D?style=flat-square&logo=github" alt="diana_libfranka_overlay"></a>
     </td>
     <td>Patches on top of upstream libfranka for Diana3, Diana7 and Diana7G2 arms, with one branch per arm.</td>
+  </tr>
+  <tr>
+    <td width="120" align="center" valign="middle"><b>Data Collection</b></td>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/labs"><img src="https://img.shields.io/badge/labs-Repo-0E8A7D?style=flat-square&logo=github" alt="labs"></a>
+    </td>
+    <td>LABS (Learning &amp; Acquisition of Behaviors Suite), forked from <a href="https://github.com/frankarobotics/labs">frankarobotics/labs</a>: a microservice-driven robot data collection platform with Diana3 and Diana7G2 support, covering single- and dual-arm teleoperation setups.</td>
+  </tr>
+  <tr>
+    <td width="120" align="center" valign="middle"><b>Teleoperation</b></td>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/gello_software"><img src="https://img.shields.io/badge/gello__software-Repo-0E8A7D?style=flat-square&logo=github" alt="gello_software"></a>
+    </td>
+    <td>GELLO low-cost teleoperation framework for robot manipulators, forked from <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>, with a ROS 2 state publisher and single- and dual-arm configurations for Diana.</td>
   </tr>
 </table>
 
