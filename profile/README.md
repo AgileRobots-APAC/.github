@@ -30,7 +30,7 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
 ---
 
 1. Read the [development manual](https://agilerobots-apac.github.io/diana_development_manual/en/) to set up your robot and development environment.
-2. Pick your integration path: **ROS 2** ([Humble](https://github.com/AgileRobots-APAC/diana_ros2/tree/humble) / Jazzy (coming soon)) or the **SDK** ([C++](https://github.com/AgileRobots-APAC/diana_sdk_cpp) / [Python](https://github.com/AgileRobots-APAC/diana_sdk_python)).
+2. Pick your integration path: **ROS 2** ([Humble](https://github.com/AgileRobots-APAC/diana_ros2/tree/humble) / [Jazzy](https://github.com/AgileRobots-APAC/diana_ros2/tree/jazzy)) or the **SDK** ([C++](https://github.com/AgileRobots-APAC/diana_sdk_cpp) / [Python](https://github.com/AgileRobots-APAC/diana_sdk_python)).
 3. Run the examples ([C++](https://github.com/AgileRobots-APAC/diana_examples_cpp) / [Python](https://github.com/AgileRobots-APAC/diana_examples_python)) to verify your setup, then build your own application.
 
 ### 📂 Repositories
@@ -47,9 +47,9 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
   </tr>
   <tr>
     <td>
-      <img src="https://img.shields.io/badge/diana__ros2-Jazzy%20(coming%20soon)-22314E?style=flat-square&logo=ros&logoColor=white" alt="diana_ros2 Jazzy">
+      <a href="https://github.com/AgileRobots-APAC/diana_ros2/tree/jazzy"><img src="https://img.shields.io/badge/diana__ros2-Jazzy-22314E?style=flat-square&logo=ros&logoColor=white" alt="diana_ros2 Jazzy"></a>
     </td>
-    <td>ROS 2 Jazzy (Ubuntu 24.04) packages for Diana (coming soon).</td>
+    <td>ROS 2 Jazzy (Ubuntu 24.04) packages for Diana: drivers, controllers, MoveIt 2 integration, Gazebo simulation and launch files, with single-arm and dual-arm (Diana Duo) support.</td>
   </tr>
   <tr>
     <td width="120" align="center" valign="middle"><b>Controllers</b></td>

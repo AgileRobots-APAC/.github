@@ -28,7 +28,7 @@
 ---
 
 1. 阅读[开发手册](https://agilerobots-apac.github.io/diana_development_manual/)，完成机器人和开发环境的配置。
-2. 选择集成方式：**ROS 2**（[Humble](https://github.com/AgileRobots-APAC/diana_ros2/tree/humble) / Jazzy（即将推出）），或 **SDK**（[C++](https://github.com/AgileRobots-APAC/diana_sdk_cpp) / [Python](https://github.com/AgileRobots-APAC/diana_sdk_python)）。
+2. 选择集成方式：**ROS 2**（[Humble](https://github.com/AgileRobots-APAC/diana_ros2/tree/humble) / [Jazzy](https://github.com/AgileRobots-APAC/diana_ros2/tree/jazzy)），或 **SDK**（[C++](https://github.com/AgileRobots-APAC/diana_sdk_cpp) / [Python](https://github.com/AgileRobots-APAC/diana_sdk_python)）。
 3. 运行示例（[C++](https://github.com/AgileRobots-APAC/diana_examples_cpp) / [Python](https://github.com/AgileRobots-APAC/diana_examples_python)）验证环境，然后开发你自己的应用。
 
 ### 📂 代码仓库
@@ -45,9 +45,9 @@
   </tr>
   <tr>
     <td>
-      <img src="https://img.shields.io/badge/diana__ros2-Jazzy%EF%BC%88%E5%8D%B3%E5%B0%86%E6%8E%A8%E5%87%BA%EF%BC%89-22314E?style=flat-square&logo=ros&logoColor=white" alt="diana_ros2 Jazzy">
+      <a href="https://github.com/AgileRobots-APAC/diana_ros2/tree/jazzy"><img src="https://img.shields.io/badge/diana__ros2-Jazzy-22314E?style=flat-square&logo=ros&logoColor=white" alt="diana_ros2 Jazzy"></a>
     </td>
-    <td>Diana 的 ROS 2 Jazzy（Ubuntu 24.04）软件包（即将推出）。</td>
+    <td>Diana 的 ROS 2 Jazzy（Ubuntu 24.04）软件包：驱动、控制器、MoveIt 2 集成、Gazebo 仿真和 launch 文件，支持单臂和双臂（Diana Duo）。</td>
   </tr>
   <tr>
     <td width="120" align="center" valign="middle"><b>控制器</b></td>
