@@ -1,0 +1,114 @@
+# Source of truth for the "Repositories" table in profile/README.md and
+# profile/README.zh-CN.md. Edit this file, then run: python3 scripts/sync_profile.py build
+#
+# - New public repos found by the scheduled workflow are appended to the "other"
+#   category with their GitHub description; move them and translate desc_zh by hand.
+# - desc_en / desc_zh may contain raw HTML (e.g. <a> links); escape & as &amp;.
+
+org: AgileRobots-APAC
+
+# Repos that must never appear in the table.
+ignore:
+  - .github
+
+styles:
+  repo: {message: Repo, color: 0E8A7D, logo: github}
+  cpp: {message: "C++", color: 00599C, logo: cplusplus, logo_color: white}
+  python: {message: Python, color: 3776AB, logo: python, logo_color: white}
+  ros: {color: 22314E, logo: ros, logo_color: white}
+
+categories:
+  - id: ros2
+    name_en: ROS 2
+    name_zh: ROS 2
+    repos:
+      - repo: diana_ros2
+        style: ros
+        message: Humble
+        path: /tree/humble
+        desc_en: "ROS 2 Humble (Ubuntu 22.04) packages for Diana: drivers, controllers, MoveIt 2 integration and launch files."
+        desc_zh: "Diana 的 ROS 2 Humble（Ubuntu 22.04）软件包：驱动、控制器、MoveIt 2 集成和 launch 文件。"
+      - repo: diana_ros2
+        style: ros
+        message: Jazzy
+        path: /tree/jazzy
+        alt: diana_ros2 Jazzy
+        desc_en: "ROS 2 Jazzy (Ubuntu 24.04) packages for Diana: drivers, controllers, MoveIt 2 integration, Gazebo simulation and launch files, with single-arm and dual-arm (Diana Duo) support."
+        desc_zh: "Diana 的 ROS 2 Jazzy（Ubuntu 24.04）软件包：驱动、控制器、MoveIt 2 集成、Gazebo 仿真和 launch 文件，支持单臂和双臂（Diana Duo）。"
+
+  - id: controllers
+    name_en: Controllers
+    name_zh: 控制器
+    repos:
+      - repo: diana_follower_controllers
+        style: repo
+        desc_en: "ROS 2 Humble follower controllers for Diana: follow low-frequency commands from teleoperation devices (GELLO, space mouse) or AI models while keeping the 1 kHz control loop."
+        desc_zh: "Diana 的 ROS 2 Humble 跟随控制器：接收遥操作设备（GELLO、SpaceMouse）或 AI 模型发出的低频控制指令，同时保持 1 kHz 控制回路。"
+
+  - id: sdk
+    name_en: Developer SDKs
+    name_zh: 开发者 SDK
+    repos:
+      - repo: diana_sdk_cpp
+        style: cpp
+        desc_en: "C++ SDK providing libraries and APIs for integrating Diana and Thor into custom applications."
+        desc_zh: "C++ SDK，提供将 Diana 和 Thor 集成到自定义应用的库和 API。"
+      - repo: diana_sdk_python
+        style: python
+        desc_en: "Python SDK providing libraries and APIs for integrating Diana and Thor into custom applications."
+        desc_zh: "Python SDK，提供将 Diana 和 Thor 集成到自定义应用的库和 API。"
+
+  - id: examples
+    name_en: Examples
+    name_zh: 示例
+    repos:
+      - repo: diana_examples_cpp
+        style: cpp
+        desc_en: "C++ example programs for Diana and Thor: connection, motion control, state reading and more."
+        desc_zh: "Diana 和 Thor 的 C++ 示例程序：连接、运动控制、状态读取等。"
+      - repo: diana_examples_python
+        style: python
+        desc_en: "Python example programs for Diana and Thor: connection, motion control, state reading and more."
+        desc_zh: "Diana 和 Thor 的 Python 示例程序：连接、运动控制、状态读取等。"
+
+  - id: description
+    name_en: Robot Description
+    name_zh: 机器人描述
+    repos:
+      - repo: diana_description
+        style: repo
+        desc_en: "Robot description of Diana: URDF/Xacro, meshes and visualization for simulation and planning."
+        desc_zh: "Diana 机器人描述：URDF/Xacro、网格模型，用于仿真、规划和可视化。"
+
+  - id: overlay
+    name_en: Overlay
+    name_zh: 补丁（Overlay）
+    repos:
+      - repo: diana_libfranka_overlay
+        style: repo
+        desc_en: "Patches on top of upstream libfranka for Diana3, Diana7 and Diana7G2 arms, with one branch per arm."
+        desc_zh: "基于上游 libfranka 的机械臂补丁，支持 Diana3、Diana7 和 Diana7G2，每款机械臂一个分支。"
+
+  - id: data
+    name_en: Data Collection
+    name_zh: 数据采集
+    repos:
+      - repo: labs
+        style: repo
+        desc_en: 'LABS (Learning &amp; Acquisition of Behaviors Suite), forked from <a href="https://github.com/frankarobotics/labs">frankarobotics/labs</a>: a microservice-driven robot data collection platform with Diana3 and Diana7G2 support, covering single- and dual-arm teleoperation setups.'
+        desc_zh: 'LABS（Learning &amp; Acquisition of Behaviors Suite），Fork 自 <a href="https://github.com/frankarobotics/labs">frankarobotics/labs</a>：基于微服务的机器人数据采集平台，支持 Diana3 和 Diana7G2，涵盖单臂和双臂遥操作方案。'
+
+  - id: teleop
+    name_en: Teleoperation
+    name_zh: 遥操作
+    repos:
+      - repo: gello_software
+        style: repo
+        desc_en: 'GELLO low-cost teleoperation framework for robot manipulators, forked from <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>, with a ROS 2 state publisher and single- and dual-arm configurations for Diana.'
+        desc_zh: 'GELLO 低成本机械臂遥操作框架，Fork 自 <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>，为 Diana 提供 ROS 2 状态发布器以及单臂和双臂配置。'
+
+  # New public repos are appended here automatically (rendered as plain rows, no category label).
+  - id: other
+    name_en: ""
+    name_zh: ""
+    repos: []

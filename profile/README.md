@@ -37,6 +37,7 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
 
 ---
 
+<!-- repos:start -->
 <table width="100%">
   <tr>
     <td rowspan="2" width="120" align="center" valign="middle"><b>ROS 2</b></td>
@@ -113,6 +114,7 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     <td>GELLO low-cost teleoperation framework for robot manipulators, forked from <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>, with a ROS 2 state publisher and single- and dual-arm configurations for Diana.</td>
   </tr>
 </table>
+<!-- repos:end -->
 
 ### 📚 Documentation
 

@@ -1,0 +1,38 @@
+name: Update org profile
+
+# GitHub has no "repo became public" trigger for another repo, so poll every 30 minutes.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Sync public repos into the profile README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/profile.py sync
+      - name: Open pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/update-profile
+          commit-message: "docs(profile): sync repository list"
+          title: "docs(profile): sync repository list"
+          body: |
+            Automated sync of public repositories in `profile/repos.yml`.
+
+            - New public repos are added at the end of the Repositories table (no category label) with their GitHub description. Move them to the right category and fill in `desc_zh` before merging.
+            - Repos that were deleted, made private or archived are removed.
+          labels: automated
+          delete-branch: true

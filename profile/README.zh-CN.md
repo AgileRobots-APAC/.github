@@ -35,6 +35,7 @@
 
 ---
 
+<!-- repos:start -->
 <table width="100%">
   <tr>
     <td rowspan="2" width="120" align="center" valign="middle"><b>ROS 2</b></td>
@@ -111,6 +112,7 @@
     <td>GELLO 低成本机械臂遥操作框架，Fork 自 <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>，为 Diana 提供 ROS 2 状态发布器以及单臂和双臂配置。</td>
   </tr>
 </table>
+<!-- repos:end -->
 
 ### 📚 文档
 
