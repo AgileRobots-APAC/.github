@@ -113,6 +113,20 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     </td>
     <td>GELLO low-cost teleoperation framework for robot manipulators, forked from <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>, with a ROS 2 state publisher and single- and dual-arm configurations for Diana.</td>
   </tr>
+  <tr>
+    <td width="120" align="center" valign="middle"><b>diana_development_manual</b></td>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/diana_development_manual"><img src="https://img.shields.io/badge/diana__development__manual-Repo-0E8A7D?style=flat-square&logo=github" alt="diana_development_manual"></a>
+    </td>
+    <td>Bilingual developer documentation for Diana and Thor robots, covering C++, Python, FCI, and ROS 2.</td>
+  </tr>
+  <tr>
+    <td width="120" align="center" valign="middle"><b>gello_mechanical</b></td>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/gello_mechanical"><img src="https://img.shields.io/badge/gello__mechanical-Repo-0E8A7D?style=flat-square&logo=github" alt="gello_mechanical"></a>
+    </td>
+    <td>gello_mechanical</td>
+  </tr>
 </table>
 <!-- repos:end -->
 
