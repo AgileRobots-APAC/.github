@@ -111,4 +111,12 @@ categories:
   - id: other
     name_en: ""
     name_zh: ""
-    repos: []
+    repos:
+      - repo: diana_development_manual
+        style: repo
+        desc_en: "Bilingual developer documentation for Diana and Thor robots, covering C++, Python, FCI, and ROS 2."
+        desc_zh: "Bilingual developer documentation for Diana and Thor robots, covering C++, Python, FCI, and ROS 2."
+      - repo: gello_mechanical
+        style: repo
+        desc_en: "gello_mechanical"
+        desc_zh: "gello_mechanical"

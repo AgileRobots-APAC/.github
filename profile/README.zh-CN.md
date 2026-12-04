@@ -111,6 +111,20 @@
     </td>
     <td>GELLO 低成本机械臂遥操作框架，Fork 自 <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>，为 Diana 提供 ROS 2 状态发布器以及单臂和双臂配置。</td>
   </tr>
+  <tr>
+    <td width="120" align="center" valign="middle"><b>diana_development_manual</b></td>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/diana_development_manual"><img src="https://img.shields.io/badge/diana__development__manual-Repo-0E8A7D?style=flat-square&logo=github" alt="diana_development_manual"></a>
+    </td>
+    <td>Bilingual developer documentation for Diana and Thor robots, covering C++, Python, FCI, and ROS 2.</td>
+  </tr>
+  <tr>
+    <td width="120" align="center" valign="middle"><b>gello_mechanical</b></td>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/gello_mechanical"><img src="https://img.shields.io/badge/gello__mechanical-Repo-0E8A7D?style=flat-square&logo=github" alt="gello_mechanical"></a>
+    </td>
+    <td>gello_mechanical</td>
+  </tr>
 </table>
 <!-- repos:end -->
 
