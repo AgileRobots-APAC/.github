@@ -10,6 +10,8 @@ org: AgileRobots-APAC
 # Repos that must never appear in the table.
 ignore:
   - .github
+  # Linked from the Documentation table via its GitHub Pages site, not as a repo.
+  - diana_development_manual
 
 styles:
   repo: {message: Repo, color: 0E8A7D, logo: github}
