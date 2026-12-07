@@ -113,4 +113,12 @@ categories:
   - id: other
     name_en: ""
     name_zh: ""
-    repos: []
+    repos:
+      - repo: gello_mechanical
+        style: repo
+        desc_en: "gello_mechanical"
+        desc_zh: "gello_mechanical"
+      - repo: libfranka_for_diana
+        style: repo
+        desc_en: "libfranka_for_diana: a fork of Franka's libfranka 0.18.2 for Agile Robots Diana arms (Diana3 / Diana7 / Diana7G2). The arm type is a runtime argument, so one process can control different models. The library it builds is called libdiana."
+        desc_zh: "libfranka_for_diana: a fork of Franka's libfranka 0.18.2 for Agile Robots Diana arms (Diana3 / Diana7 / Diana7G2). The arm type is a runtime argument, so one process can control different models. The library it builds is called libdiana."
