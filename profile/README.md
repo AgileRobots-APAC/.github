@@ -103,7 +103,7 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     <td>
       <a href="https://github.com/AgileRobots-APAC/libfranka_for_diana"><img src="https://img.shields.io/badge/libfranka__for__diana-Repo-0E8A7D?style=flat-square&logo=github" alt="libfranka_for_diana"></a>
     </td>
-    <td>libfranka_for_diana: a fork of Franka's libfranka 0.18.2 for Agile Robots Diana arms (Diana3 / Diana7 / Diana7G2). The arm type is a runtime argument, so one process can control different models. The library it builds is called libdiana.</td>
+    <td>A fork of Franka's libfranka 0.18.2 for Agile Robots Diana arms (Diana3 / Diana7 / Diana7G2). The arm type is a runtime argument, so one process can control different models. The library it builds is called libdiana.</td>
   </tr>
   <tr>
     <td width="120" align="center" valign="middle"><b>Data Collection</b></td>
@@ -123,7 +123,7 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     <td>
       <a href="https://github.com/AgileRobots-APAC/gello_mechanical"><img src="https://img.shields.io/badge/gello__mechanical-Repo-0E8A7D?style=flat-square&logo=github" alt="gello_mechanical"></a>
     </td>
-    <td>GELLO mechanical repo</td>
+    <td>This is the central repo that holds the mechanical parts for GELLO</td>
   </tr>
 </table>
 <!-- repos:end -->

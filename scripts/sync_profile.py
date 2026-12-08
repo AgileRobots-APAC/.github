@@ -130,7 +130,9 @@ def sync():
         DATA.write_text(stripped, encoding="utf-8")
         data = load()
     new = [r for r in found if r["name"] not in known and not r.get("archived") and not r.get("private")]
-    other = next(c for c in data["categories"] if c["id"] == "other")
+    other = next((c for c in data["categories"] if c["id"] == "other"), None)
+    if other is None:
+        sys.exit('repos.yml has no category with id "other"; add it back (see git history)')
     entries = []
     for r in sorted(new, key=lambda r: r["name"]):
         desc = (r.get("description") or r["name"]).replace("&", "&amp;").replace("<", "&lt;")
