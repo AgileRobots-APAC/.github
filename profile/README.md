@@ -93,11 +93,17 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     <td>Robot description of Diana: URDF/Xacro, meshes and visualization for simulation and planning.</td>
   </tr>
   <tr>
-    <td width="120" align="center" valign="middle"><b>Overlay</b></td>
+    <td rowspan="2" width="120" align="center" valign="middle"><b>Overlay</b></td>
     <td>
       <a href="https://github.com/AgileRobots-APAC/diana_libfranka_overlay"><img src="https://img.shields.io/badge/diana__libfranka__overlay-Repo-0E8A7D?style=flat-square&logo=github" alt="diana_libfranka_overlay"></a>
     </td>
     <td>Patches on top of upstream libfranka for Diana3, Diana7 and Diana7G2 arms, with one branch per arm.</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/libfranka_for_diana"><img src="https://img.shields.io/badge/libfranka__for__diana-Repo-0E8A7D?style=flat-square&logo=github" alt="libfranka_for_diana"></a>
+    </td>
+    <td>A fork of Franka's libfranka 0.18.2 for Agile Robots Diana arms (Diana3 / Diana7 / Diana7G2). The arm type is a runtime argument, so one process can control different models. The library it builds is called libdiana.</td>
   </tr>
   <tr>
     <td width="120" align="center" valign="middle"><b>Data Collection</b></td>
@@ -107,11 +113,17 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     <td>LABS (Learning &amp; Acquisition of Behaviors Suite), forked from <a href="https://github.com/frankarobotics/labs">frankarobotics/labs</a>: a microservice-driven robot data collection platform with Diana3 and Diana7G2 support, covering single- and dual-arm teleoperation setups.</td>
   </tr>
   <tr>
-    <td width="120" align="center" valign="middle"><b>Teleoperation</b></td>
+    <td rowspan="2" width="120" align="center" valign="middle"><b>Teleoperation</b></td>
     <td>
       <a href="https://github.com/AgileRobots-APAC/gello_software"><img src="https://img.shields.io/badge/gello__software-Repo-0E8A7D?style=flat-square&logo=github" alt="gello_software"></a>
     </td>
     <td>GELLO low-cost teleoperation framework for robot manipulators, forked from <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>, with a ROS 2 state publisher and single- and dual-arm configurations for Diana.</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/gello_mechanical"><img src="https://img.shields.io/badge/gello__mechanical-Repo-0E8A7D?style=flat-square&logo=github" alt="gello_mechanical"></a>
+    </td>
+    <td>This is the central repo that holds the mechanical parts for GELLO</td>
   </tr>
 </table>
 <!-- repos:end -->
