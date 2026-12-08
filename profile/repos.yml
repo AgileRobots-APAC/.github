@@ -113,13 +113,9 @@ categories:
         style: repo
         desc_en: 'GELLO low-cost teleoperation framework for robot manipulators, forked from <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>, with a ROS 2 state publisher and single- and dual-arm configurations for Diana.'
         desc_zh: 'GELLO 低成本机械臂遥操作框架，Fork 自 <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>，为 Diana 提供 ROS 2 状态发布器以及单臂和双臂配置。'
-
-  # New public repos are appended here automatically (rendered as plain rows, no category label).
-  - id: Gello
-    name_en: "gello_mechanical"
-    name_zh: "gello机械部件"
     repos:
       - repo: gello_mechanical
         style: repo
         desc_en: "This is the central repo that holds the mechanical parts for GELLO"
         desc_zh: "存放 GELLO 机械部件的核心仓库"
+
