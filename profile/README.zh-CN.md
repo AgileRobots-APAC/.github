@@ -91,11 +91,17 @@
     <td>Diana 机器人描述：URDF/Xacro、网格模型，用于仿真、规划和可视化。</td>
   </tr>
   <tr>
-    <td width="120" align="center" valign="middle"><b>补丁（Overlay）</b></td>
+    <td rowspan="2" width="120" align="center" valign="middle"><b>补丁（Overlay）</b></td>
     <td>
       <a href="https://github.com/AgileRobots-APAC/diana_libfranka_overlay"><img src="https://img.shields.io/badge/diana__libfranka__overlay-Repo-0E8A7D?style=flat-square&logo=github" alt="diana_libfranka_overlay"></a>
     </td>
     <td>基于上游 libfranka 的机械臂补丁，支持 Diana3、Diana7 和 Diana7G2，每款机械臂一个分支。</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/AgileRobots-APAC/libfranka_for_diana"><img src="https://img.shields.io/badge/libfranka__for__diana-Repo-0E8A7D?style=flat-square&logo=github" alt="libfranka_for_diana"></a>
+    </td>
+    <td>libfranka_for_diana：这是基于 Franka 原版 libfranka 0.18.2 的一个分支版本，专为 Agile Robots Diana 系列机械臂（Diana3 / Diana7 / Diana7G2）而开发。机械臂型号可通过运行时参数指定，因此单个进程即可控制不同型号的机械臂。该项目编译生成的库文件名为 libdiana。</td>
   </tr>
   <tr>
     <td width="120" align="center" valign="middle"><b>数据采集</b></td>
@@ -105,25 +111,17 @@
     <td>LABS（Learning &amp; Acquisition of Behaviors Suite），Fork 自 <a href="https://github.com/frankarobotics/labs">frankarobotics/labs</a>：基于微服务的机器人数据采集平台，支持 Diana3 和 Diana7G2，涵盖单臂和双臂遥操作方案。</td>
   </tr>
   <tr>
-    <td width="120" align="center" valign="middle"><b>遥操作</b></td>
+    <td rowspan="2" width="120" align="center" valign="middle"><b>遥操作</b></td>
     <td>
       <a href="https://github.com/AgileRobots-APAC/gello_software"><img src="https://img.shields.io/badge/gello__software-Repo-0E8A7D?style=flat-square&logo=github" alt="gello_software"></a>
     </td>
     <td>GELLO 低成本机械臂遥操作框架，Fork 自 <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>，为 Diana 提供 ROS 2 状态发布器以及单臂和双臂配置。</td>
   </tr>
   <tr>
-    <td width="120" align="center" valign="middle"><b>gello_mechanical</b></td>
     <td>
       <a href="https://github.com/AgileRobots-APAC/gello_mechanical"><img src="https://img.shields.io/badge/gello__mechanical-Repo-0E8A7D?style=flat-square&logo=github" alt="gello_mechanical"></a>
     </td>
-    <td>gello_mechanical</td>
-  </tr>
-  <tr>
-    <td width="120" align="center" valign="middle"><b>libfranka_for_diana</b></td>
-    <td>
-      <a href="https://github.com/AgileRobots-APAC/libfranka_for_diana"><img src="https://img.shields.io/badge/libfranka__for__diana-Repo-0E8A7D?style=flat-square&logo=github" alt="libfranka_for_diana"></a>
-    </td>
-    <td>libfranka_for_diana: a fork of Franka's libfranka 0.18.2 for Agile Robots Diana arms (Diana3 / Diana7 / Diana7G2). The arm type is a runtime argument, so one process can control different models. The library it builds is called libdiana.</td>
+    <td>GELLO 机械臂模型</td>
   </tr>
 </table>
 <!-- repos:end -->
