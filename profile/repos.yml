@@ -90,6 +90,11 @@ categories:
         style: repo
         desc_en: "Patches on top of upstream libfranka for Diana3, Diana7 and Diana7G2 arms, with one branch per arm."
         desc_zh: "基于上游 libfranka 的机械臂补丁，支持 Diana3、Diana7 和 Diana7G2，每款机械臂一个分支。"
+      - repo: libfranka_for_diana
+        style: repo
+        desc_en: "A fork of Franka's libfranka 0.18.2 for Agile Robots Diana arms (Diana3 / Diana7 / Diana7G2). The arm type is a runtime argument, so one process can control different models. The library it builds is called libdiana."
+        desc_zh: "这是基于 Franka 原版 libfranka 0.18.2 分支开发的一个版本，专为 Agile Robots Diana 系列机械臂（Diana3 / Diana7 / Diana7G2）设计。机械臂型号可通过运行时参数指定，因此单个进程即可控制不同型号的机械臂。该库编译后的名称为 libdiana。"
+
 
   - id: data
     name_en: Data Collection
@@ -110,15 +115,11 @@ categories:
         desc_zh: 'GELLO 低成本机械臂遥操作框架，Fork 自 <a href="https://github.com/wuphilipp/gello_software">wuphilipp/gello_software</a>，为 Diana 提供 ROS 2 状态发布器以及单臂和双臂配置。'
 
   # New public repos are appended here automatically (rendered as plain rows, no category label).
-  - id: other
-    name_en: ""
-    name_zh: ""
+  - id: Gello
+    name_en: "gello_mechanical"
+    name_zh: "gello机械部件"
     repos:
       - repo: gello_mechanical
         style: repo
-        desc_en: "gello_mechanical"
-        desc_zh: "gello_mechanical"
-      - repo: libfranka_for_diana
-        style: repo
-        desc_en: "libfranka_for_diana: a fork of Franka's libfranka 0.18.2 for Agile Robots Diana arms (Diana3 / Diana7 / Diana7G2). The arm type is a runtime argument, so one process can control different models. The library it builds is called libdiana."
-        desc_zh: "libfranka_for_diana: a fork of Franka's libfranka 0.18.2 for Agile Robots Diana arms (Diana3 / Diana7 / Diana7G2). The arm type is a runtime argument, so one process can control different models. The library it builds is called libdiana."
+        desc_en: "This is the central repo that holds the mechanical parts for GELLO"
+        desc_zh: "存放 GELLO 机械部件的核心仓库"
