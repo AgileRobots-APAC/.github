@@ -122,4 +122,8 @@ categories:
   - id: other
     name_en: ""
     name_zh: ""
-    repos: []
+    repos:
+      - repo: customer_support
+        style: repo
+        desc_en: "Customer Technical Support and Knowledge Base"
+        desc_zh: "Customer Technical Support and Knowledge Base"
