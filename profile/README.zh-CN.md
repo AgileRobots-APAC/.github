@@ -123,15 +123,6 @@
     </td>
     <td>存放 GELLO 机械部件的核心仓库</td>
   </tr>
-  <tr>
-    <td width="120" align="center" valign="middle"><b>讨论区</b></td>
-    <td>
-    <a href="https://github.com/AgileRobots-APAC/customer_support/discussions">
-      <img src="https://img.shields.io/badge/customer__support-Discussions-0E8A7D?style=flat-square&amp;logo=github" alt="customer_support Discussions">
-    </a>
-    </td>
-    <td>客户技术讨论区</td>
-  </tr>
 </table>
 <!-- repos:end -->
 
@@ -167,6 +158,12 @@
     <td>Thor 资料与参考文档。</td>
   </tr>
 </table>
+
+### 💬 讨论区
+
+---
+
+有技术问题、功能建议或使用心得？欢迎前往 [Agile Robots APAC 讨论区](https://github.com/orgs/AgileRobots-APAC/discussions) 提问、获取工程师支持并查看官方公告。
 
 ### 📧 联系我们
 
