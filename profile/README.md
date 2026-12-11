@@ -125,15 +125,6 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     </td>
     <td>This is the central repo that holds the mechanical parts for GELLO</td>
   </tr>
-  <tr>
-    <td width="120" align="center" valign="middle"><b>Discussion</b></td>
-    <td>
-    <a href="https://github.com/AgileRobots-APAC/customer_support/discussions">
-      <img src="https://img.shields.io/badge/customer__support-Discussions-0E8A7D?style=flat-square&amp;logo=github" alt="customer_support">
-    </a>
-    </td>
-    <td>Customer Technical Discussion Forum</td>
-  </tr>
 </table>
 <!-- repos:end -->
 
@@ -169,6 +160,12 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     <td>Thor resources and reference materials.</td>
   </tr>
 </table>
+
+### 💬 Discussions
+
+---
+
+Have a technical question, an idea, or something to share? Join the [Agile Robots APAC Discussions](https://github.com/orgs/AgileRobots-APAC/discussions) to ask questions, get help from our engineers, and read official announcements.
 
 ### 📧 Contact Us
 

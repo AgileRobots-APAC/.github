@@ -12,6 +12,8 @@ ignore:
   - .github
   # Linked from the Documentation table via its GitHub Pages site, not as a repo.
   - diana_development_manual
+  # Replaced by the org-level Discussions (hosted in .github).
+  - customer_support
 
 styles:
   repo: {message: Repo, color: 0E8A7D, logo: github}
@@ -119,11 +121,3 @@ categories:
         desc_zh: "存放 GELLO 机械部件的核心仓库"
 
   # New public repos are appended here automatically (rendered as plain rows, no category label).
-  - id: customer_support
-    name_en: "Discussion"
-    name_zh: "讨论区"
-    repos:
-      - repo: customer_support
-        style: repo
-        desc_en: "Customer Technical Discussion Forum"
-        desc_zh: "客户技术讨论区"
