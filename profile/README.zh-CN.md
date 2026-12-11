@@ -123,6 +123,15 @@
     </td>
     <td>存放 GELLO 机械部件的核心仓库</td>
   </tr>
+  <tr>
+    <td width="120" align="center" valign="middle"><b>讨论区</b></td>
+    <td>
+    <a href="https://github.com/AgileRobots-APAC/customer_support/discussions">
+      <img src="https://img.shields.io/badge/customer__support-Discussions-0E8A7D?style=flat-square&amp;logo=github" alt="customer_support Discussions">
+    </a>
+    </td>
+    <td>客户技术讨论区</td>
+  </tr>
 </table>
 <!-- repos:end -->
 
