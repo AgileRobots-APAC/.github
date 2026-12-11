@@ -119,11 +119,11 @@ categories:
         desc_zh: "存放 GELLO 机械部件的核心仓库"
 
   # New public repos are appended here automatically (rendered as plain rows, no category label).
-  - id: other
-    name_en: ""
-    name_zh: ""
+  - id: customer_support
+    name_en: "Discussion"
+    name_zh: "讨论区"
     repos:
       - repo: customer_support
         style: repo
         desc_en: "Customer Technical Support and Knowledge Base"
-        desc_zh: "Customer Technical Support and Knowledge Base"
+        desc_zh: "客户技术支持与知识库"
