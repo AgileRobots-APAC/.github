@@ -125,5 +125,5 @@ categories:
     repos:
       - repo: customer_support
         style: repo
-        desc_en: "Customer Technical Support and Knowledge Base"
-        desc_zh: "客户技术支持与知识库"
+        desc_en: "Customer Technical Discussion Forum"
+        desc_zh: "客户技术讨论区"
