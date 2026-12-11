@@ -12,8 +12,6 @@ ignore:
   - .github
   # Linked from the Documentation table via its GitHub Pages site, not as a repo.
   - diana_development_manual
-  # Replaced by the org-level Discussions (hosted in .github).
-  - customer_support
 
 styles:
   repo: {message: Repo, color: 0E8A7D, logo: github}
