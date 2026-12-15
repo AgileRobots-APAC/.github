@@ -142,23 +142,17 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     <td>Development manual for Diana and Thor: installation guides, tutorials and usage of commonly used APIs.</td>
   </tr>
   <tr>
-    <td rowspan="3" width="120" align="center" valign="middle"><b>Feishu (Lark)</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Diana%20Technical%20Manual-Docs%20(coming%20soon)-2E7D32?style=flat-square&logo=readthedocs&logoColor=white" alt="Diana Technical Manual">
-    </td>
-    <td>Diana technical manual (coming soon): product manual (robot arm, control box, teach pendant, compatibility), models and simulation, operation, safety, software development, applications and solutions, and FAQ.</td>
-  </tr>
-  <tr>
+    <td rowspan="2" width="120" align="center" valign="middle"><b>Feishu (Lark)</b></td>
     <td>
       <a href="https://agilerobots.feishu.cn/wiki/space/7604738168612473794"><img src="https://img.shields.io/badge/Diana%20Resources-Docs-2E7D32?style=flat-square&logo=readthedocs&logoColor=white" alt="Diana Resources"></a>
     </td>
-    <td>Diana resources and reference materials.</td>
+    <td>Diana resources and reference materials: product manual (robot arm, control box, teach pendant, compatibility), models and simulation, operation, safety, software development, applications and solutions, and FAQ.</td>
   </tr>
   <tr>
     <td>
       <a href="https://agilerobots.feishu.cn/wiki/space/7620696065129417672"><img src="https://img.shields.io/badge/Thor%20Resources-Docs-2E7D32?style=flat-square&logo=readthedocs&logoColor=white" alt="Thor Resources"></a>
     </td>
-    <td>Thor resources and reference materials.</td>
+    <td>Thor resources and reference materials (in development).</td>
   </tr>
 </table>
 
