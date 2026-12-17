@@ -13,6 +13,7 @@
 [![Website](https://img.shields.io/badge/Website-2C3E50?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.agile-robots.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/agile-robots-se/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AgileRobots-APAC)
+[![Discussions](https://img.shields.io/badge/Discussions-0E8A7D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orgs/AgileRobots-APAC/discussions)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:service.apac@agile-robots.com)
 
 </div>
@@ -125,15 +126,6 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     </td>
     <td>This is the central repo that holds the mechanical parts for GELLO</td>
   </tr>
-  <tr>
-    <td width="120" align="center" valign="middle"><b>Discussion</b></td>
-    <td>
-    <a href="https://github.com/AgileRobots-APAC/customer_support/discussions">
-      <img src="https://img.shields.io/badge/customer__support-Discussions-0E8A7D?style=flat-square&amp;logo=github" alt="customer_support">
-    </a>
-    </td>
-    <td>Customer Technical Discussion Forum</td>
-  </tr>
 </table>
 <!-- repos:end -->
 
@@ -150,25 +142,25 @@ Founded in 2018, Agile Robots has built a unique portfolio that covers all areas
     <td>Development manual for Diana and Thor: installation guides, tutorials and usage of commonly used APIs.</td>
   </tr>
   <tr>
-    <td rowspan="3" width="120" align="center" valign="middle"><b>Feishu (Lark)</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Diana%20Technical%20Manual-Docs%20(coming%20soon)-2E7D32?style=flat-square&logo=readthedocs&logoColor=white" alt="Diana Technical Manual">
-    </td>
-    <td>Diana technical manual (coming soon): product manual (robot arm, control box, teach pendant, compatibility), models and simulation, operation, safety, software development, applications and solutions, and FAQ.</td>
-  </tr>
-  <tr>
+    <td rowspan="2" width="120" align="center" valign="middle"><b>Feishu (Lark)</b></td>
     <td>
       <a href="https://agilerobots.feishu.cn/wiki/space/7604738168612473794"><img src="https://img.shields.io/badge/Diana%20Resources-Docs-2E7D32?style=flat-square&logo=readthedocs&logoColor=white" alt="Diana Resources"></a>
     </td>
-    <td>Diana resources and reference materials.</td>
+    <td>Diana resources and reference materials: product manual (robot arm, control box, teach pendant, compatibility), models and simulation, operation, safety, software development, applications and solutions, and FAQ.</td>
   </tr>
   <tr>
     <td>
       <a href="https://agilerobots.feishu.cn/wiki/space/7620696065129417672"><img src="https://img.shields.io/badge/Thor%20Resources-Docs-2E7D32?style=flat-square&logo=readthedocs&logoColor=white" alt="Thor Resources"></a>
     </td>
-    <td>Thor resources and reference materials.</td>
+    <td>Thor resources and reference materials (in development).</td>
   </tr>
 </table>
+
+### 💬 Discussions
+
+---
+
+Have a technical question, an idea, or something to share? Join the [Agile Robots APAC Discussions](https://github.com/orgs/AgileRobots-APAC/discussions) to ask questions, get help from our engineers, and read official announcements.
 
 ### 📧 Contact Us
 

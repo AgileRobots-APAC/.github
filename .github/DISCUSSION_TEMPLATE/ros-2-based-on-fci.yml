@@ -1,0 +1,79 @@
+
+title: "[ROS 2] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Agile Robots Technical Support
+
+        Please provide the following information to help our engineers investigate your issue.
+
+  - type: dropdown
+    id: robot_model
+    attributes:
+      label: Robot Model
+      options:
+        - Diana3
+        - Diana7
+        - Diana7G2
+        - Diana3 Duo
+        - Diana7 Duo
+        - Diana7G2 Duo
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: software_version
+    attributes:
+      label: FCI / Firmware / Software Version
+      placeholder: "e.g. libdiana 1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: ros_version
+    attributes:
+      label: ROS 2 Distribution
+      description: Fill in if applicable.
+      placeholder: "e.g. Humble / Jazzy"
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Description
+      description: Describe the problem you encountered.
+      placeholder: Explain what happened and when it occurred.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. 
+        2. 
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and Actual Behavior
+      description: What did you expect, and what actually happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error Messages / Logs
+      description: Paste relevant error messages and logs. Remove sensitive information first.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Add any other relevant details. You can attach screenshots and files after creating the discussion.
