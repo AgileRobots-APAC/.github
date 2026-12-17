@@ -127,3 +127,8 @@ categories:
         style: repo
         desc_en: "Customer Technical Discussion Forum"
         desc_zh: "客户技术讨论区"
+
+  - id: other
+    name_en: ""
+    name_zh: ""
+    repos: []
